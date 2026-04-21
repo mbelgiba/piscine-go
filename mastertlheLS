@@ -1,0 +1,2 @@
+#!/bin/bash
+ls -ltu --time=atime --ignore='.*' --ignore='..' -p | grep -v '/$' | tr '\n' ',' | sed 's/,$/\n/;s/,/, /g'
